@@ -69,7 +69,6 @@
   "Sat Dec 12 6:00 PM - 9:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
   "Sat Dec 19 6:00 PM - 9:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
   "Sat Dec 19 6:00 PM - 9:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
-  "Sat Dec 5 6:00 PM - 9:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
   "Sat Dec 5 6:00 PM - 9:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
   "Sat Dec 5 9:00 AM - 12:00 PM EST | $26.00 | Advanced Co Ed Open Play | Commonpoint Queens",
   "Sun Dec 13 1:30 PM - 5:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
@@ -79,7 +78,9 @@
   "Sun Dec 6 1:30 PM - 5:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
   "Sun Dec 6 1:30 PM - 5:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies"
  ],
- "missing": {},
+ "missing": {
+  "Sat Dec 5 6:00 PM - 9:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies": 1
+ },
  "removed": [
   "Fri Nov 13 6:30 PM - 10:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
   "Fri Nov 13 6:30 PM - 10:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
