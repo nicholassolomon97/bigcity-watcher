@@ -77,7 +77,6 @@
   "Wed Nov 25 7:30 PM - 10:30 PM EST | $26.00 | Women's Open Play | York Preparatory School"
  ],
  "current": [
-  "Fri Dec 11 7:30 PM - 10:15 PM EST | $26.00 | Advanced Co Ed Open Play | Information Technology High School",
   "Fri Dec 18 6:00 PM - 10:00 PM EST | $15.00 | Intermediate Co Ed Open Play | Post - Baltic",
   "Fri Dec 18 6:00 PM - 8:00 PM EST | $26.00 | Women's Open Play | York Preparatory School",
   "Fri Dec 18 6:30 PM - 10:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
@@ -104,11 +103,12 @@
   "Tue Dec 15 7:30 PM - 10:15 PM EST | $26.00 | Advanced Co Ed Open Play | Information Technology High School"
  ],
  "missing": {
-  "Fri Dec 11 6:30 PM - 10:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies": 1,
-  "Fri Dec 11 8:00 PM - 10:00 PM EST | $10.00 | Intermediate Co Ed Open Play | Post - Baltic": 1,
-  "Fri Dec 11 6:30 PM - 10:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies": 1
+  "Fri Dec 11 7:30 PM - 10:15 PM EST | $26.00 | Advanced Co Ed Open Play | Information Technology High School": 1
  },
  "removed": [
+  "Fri Dec 11 6:30 PM - 10:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
+  "Fri Dec 11 6:30 PM - 10:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
+  "Fri Dec 11 8:00 PM - 10:00 PM EST | $10.00 | Intermediate Co Ed Open Play | Post - Baltic",
   "Fri Dec 4 6:00 PM - 10:00 PM EST | $26.00 | Women's Open Play | York Preparatory School",
   "Fri Dec 4 6:30 PM - 10:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
   "Fri Dec 4 6:30 PM - 10:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
