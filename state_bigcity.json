@@ -101,9 +101,7 @@
   "Tue Dec 15 7:00 PM - 11:00 PM EST | $26.00 | Advanced Co Ed Open Play | The Post BK",
   "Tue Dec 15 7:30 PM - 10:15 PM EST | $26.00 | Advanced Co Ed Open Play | Information Technology High School"
  ],
- "missing": {
-  "Sat Dec 12 9:00 AM - 12:00 PM EST | $15.00 | Advanced Co Ed Open Play | Commonpoint Queens": 1
- },
+ "missing": {},
  "removed": [
   "Fri Dec 11 6:30 PM - 10:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
   "Fri Dec 11 6:30 PM - 10:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
@@ -123,6 +121,7 @@
   "Mon Dec 14 7:00 PM - 9:00 PM EST | $26.00 | Advanced Co Ed Open Play | Seward Park Educational Complex",
   "Mon Nov 16 8:00 PM - 10:00 PM EST | $10.00 | Intermediate Co Ed Open Play | Post - Baltic",
   "Mon Nov 23 8:00 PM - 10:00 PM EST | $10.00 | Intermediate Co Ed Open Play | Post - Baltic",
+  "Sat Dec 12 9:00 AM - 12:00 PM EST | $15.00 | Advanced Co Ed Open Play | Commonpoint Queens",
   "Sat Dec 19 6:00 PM - 9:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
   "Sat Dec 19 6:00 PM - 9:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
   "Sat Dec 19 9:00 AM - 12:00 PM EST | $15.00 | Advanced Co Ed Open Play | Commonpoint Queens",
