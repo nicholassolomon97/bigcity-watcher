@@ -90,7 +90,6 @@
   "Sat Dec 12 1:00 PM - 5:00 PM EST | $15.00 | Advanced Co Ed Open Play | Post - Baltic",
   "Sat Dec 12 6:00 PM - 9:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
   "Sat Dec 12 6:00 PM - 9:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
-  "Sat Dec 12 9:00 AM - 12:00 PM EST | $15.00 | Advanced Co Ed Open Play | Commonpoint Queens",
   "Sun Dec 13 1:30 PM - 5:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
   "Sun Dec 13 1:30 PM - 5:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
   "Sun Dec 20 1:30 PM - 5:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
@@ -103,11 +102,12 @@
   "Tue Dec 15 7:30 PM - 10:15 PM EST | $26.00 | Advanced Co Ed Open Play | Information Technology High School"
  ],
  "missing": {
-  "Fri Dec 11 7:30 PM - 10:15 PM EST | $26.00 | Advanced Co Ed Open Play | Information Technology High School": 1
+  "Sat Dec 12 9:00 AM - 12:00 PM EST | $15.00 | Advanced Co Ed Open Play | Commonpoint Queens": 1
  },
  "removed": [
   "Fri Dec 11 6:30 PM - 10:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
   "Fri Dec 11 6:30 PM - 10:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
+  "Fri Dec 11 7:30 PM - 10:15 PM EST | $26.00 | Advanced Co Ed Open Play | Information Technology High School",
   "Fri Dec 11 8:00 PM - 10:00 PM EST | $10.00 | Intermediate Co Ed Open Play | Post - Baltic",
   "Fri Dec 4 6:00 PM - 10:00 PM EST | $26.00 | Women's Open Play | York Preparatory School",
   "Fri Dec 4 6:30 PM - 10:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
