@@ -87,8 +87,6 @@
   "Mon Dec 14 7:00 PM - 9:00 PM EST | $21.00 | Advanced Co Ed Open Play | Seward Park Educational Complex",
   "Mon Dec 14 7:30 PM - 10:15 PM EST | $26.00 | Advanced Co Ed Open Play | Information Technology High School",
   "Mon Dec 14 8:00 PM - 11:00 PM EST | $26.00 | Advanced Co Ed Open Play | New Post at 53 Knickerbocker Ave",
-  "Sat Dec 12 6:00 PM - 9:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
-  "Sat Dec 12 6:00 PM - 9:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
   "Sun Dec 13 1:30 PM - 5:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
   "Sun Dec 13 1:30 PM - 5:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
   "Sun Dec 20 1:30 PM - 5:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
@@ -100,7 +98,10 @@
   "Tue Dec 15 7:00 PM - 11:00 PM EST | $26.00 | Advanced Co Ed Open Play | The Post BK",
   "Tue Dec 15 7:30 PM - 10:15 PM EST | $26.00 | Advanced Co Ed Open Play | Information Technology High School"
  ],
- "missing": {},
+ "missing": {
+  "Sat Dec 12 6:00 PM - 9:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies": 1,
+  "Sat Dec 12 6:00 PM - 9:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies": 1
+ },
  "removed": [
   "Fri Dec 11 6:30 PM - 10:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
   "Fri Dec 11 6:30 PM - 10:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
