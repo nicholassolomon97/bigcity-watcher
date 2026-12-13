@@ -98,10 +98,7 @@
   "Tue Dec 15 7:00 PM - 11:00 PM EST | $26.00 | Advanced Co Ed Open Play | The Post BK",
   "Tue Dec 15 7:30 PM - 10:15 PM EST | $26.00 | Advanced Co Ed Open Play | Information Technology High School"
  ],
- "missing": {
-  "Sun Dec 13 1:30 PM - 5:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies": 1,
-  "Sun Dec 13 1:30 PM - 5:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies": 1
- },
+ "missing": {},
  "removed": [
   "Fri Dec 11 6:30 PM - 10:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
   "Fri Dec 11 6:30 PM - 10:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
@@ -137,6 +134,8 @@
   "Sat Nov 14 4:30 PM - 8:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | Limited Spots",
   "Sat Nov 21 4:30 PM - 8:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
   "Sat Nov 21 4:30 PM - 8:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
+  "Sun Dec 13 1:30 PM - 5:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
+  "Sun Dec 13 1:30 PM - 5:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
   "Sun Dec 6 1:30 PM - 5:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
   "Sun Dec 6 1:30 PM - 5:00 PM EST | $26.00 | Intermediate Co Ed Open Play - Right Court | High School for Environmental Studies",
   "Sun Nov 15 1:30 PM - 5:00 PM EST | $26.00 | Advanced Co Ed Open Play - Left Court | High School for Environmental Studies",
